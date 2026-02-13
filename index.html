@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mae 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 350px;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2.2em;
+}
+
+p {
+    color: #555;
+    font-size: 1.1em;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff758f;
+}
+
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hai Mae 🐰💖</h1>
+    <p>
+        Selamat Hari Valentine!  
+        <br><br>
+        Kamu itu lucu, manis, dan bikin senyum tanpa alasan 😆🌸  
+        Makasih ya udah jadi Mae yang selalu bikin hari lebih cerah ☀️
+    </p>
+    <button onclick="showLove()">Klik ini dong 💌</button>
+</div>
+
+<script>
+function showLove() {
+    alert("Maeee 💕 Jangan lupa senyum hari ini ya 😆💖 Kamu itu spesial banget!");
+}
+
+// emoji hati lucu
+const emojis = ["💖","💗","💘","💕","🐰","🌸"];
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
